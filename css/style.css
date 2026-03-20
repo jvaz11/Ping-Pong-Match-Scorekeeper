@@ -2,7 +2,6 @@ body {
     padding: 20px;
     font-family: sans-serif;
     background: #465669;
-    touch-action: manipulation;
 }
 
 .headline1 {
